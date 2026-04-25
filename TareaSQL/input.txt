@@ -1,0 +1,2 @@
+SELECT  * FROM tabla1 as A 
+INNER JOIN tabla2 as B ON A.CODIGO = B.CODIGO
